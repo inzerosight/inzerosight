@@ -1,41 +1,35 @@
 # Privacy Policy for inØsight
 
-**Last updated:** September 13, 2026
+**Last updated:** November 30, 2026
 
-inØsight ("the extension", "we", "us", or "our") is committed to protecting your privacy. This Privacy Policy outlines how inØsight handles user data.
+inØsight **does not collect, store, transmit or sell any personal data, browsing history or user information**.
 
-## 1. No Data Collection
+## Nothing collected
 
-inØsight **does not collect, store, transmit, or sell any personal data, browsing history, or user information**.
+- **No analytics or telemetry:** no analytics services, trackers or telemetry tools.
+- **No remote servers:** the extension doesn't talk to any external server or third-party API.
+- **No account:** nothing to sign up for and no personal information needed.
 
-- **No Analytics or Telemetry:** We do not use any analytics services, trackers, or telemetry tools.
-- **No Remote Servers:** The extension does not communicate with external servers or third-party APIs.
-- **No Account Required:** You do not need to create an account or provide personal information to use inØsight.
+## Everything stays local
 
-## 2. Local Processing
+Encoding, decoding, encryption, decryption and signature parsing all run **100% locally in your browser**.
 
-All operations performed by inØsight—including text encoding, decoding, encryption, decryption, and signature parsing—take place **100% locally within your browser**.
+- Text typed into the popup or found on web pages stays on your device.
+- Passwords for encryption and decryption are held in memory only, never saved or sent anywhere.
 
-- Text entered into the extension popup or detected on web pages remains strictly on your device.
-- Passwords entered for encryption or decryption are processed locally in memory and are never saved, cached to persistent storage, or transmitted anywhere.
+## Permissions
 
-## 3. Extension Permissions & Content Scripts
+- **Web page content (`<all_urls>`):** used only to scan the page's text for inØsight's zero-width signatures, so the on-screen decode/decrypt button can be shown. No page content, personal details or browsing activity is tracked, logged or recorded.
+- **Clipboard (`clipboardWrite`):** used to copy encoded text when you ask in the popup. Nothing is sent anywhere.
 
-inØsight requests permissions only to function as intended:
+## Third parties
 
-- **Web Page Content (`<all_urls>`):** Used strictly to scan text nodes in the Document Object Model (DOM) for inØsight zero-width Unicode signatures so the local on-screen decode/decrypt button can be displayed. No page content, personal details, or browsing activity is tracked, logged, or recorded.
-- **Clipboard (`clipboardWrite`):** Used to copy encoded text when requested in the popup. Clipboard contents are processed locally and are not transmitted.
+No user data is shared with, transferred to or disclosed to any third party.
 
-## 4. Third-Party Disclosures
+## Changes
 
-We do not share, transfer, or disclose any user data with third parties under any circumstances.
+Changes to this policy are posted in this repository.
 
-## 5. Changes to This Policy
+## Contact
 
-If we update this Privacy Policy, changes will be posted directly to this repository.
-
-## 6. Contact
-
-If you have questions about this Privacy Policy, please open an issue at:
-[https://github.com/inzerosight/inzerosight](https://github.com/inzerosight/inzerosight)
-or contact the developer at: planetrenox@pm.me
+Open an issue at [github.com/inzerosight/inzerosight](https://github.com/inzerosight/inzerosight) or email planetrenox@pm.me.
