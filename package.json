@@ -12,7 +12,7 @@
     "build": "bun run build:firefox && bun run build:chrome"
   },
   "dependencies": {
-    "@noble/ciphers": "2.4.0",
+    "@noble/ciphers": "2.5.0",
     "blakejs": "1.2.1",
     "generic-speck": "1.2.0",
     "hash-wasm": "4.13.0",
